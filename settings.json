@@ -6,8 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "ShamsSMP.aternos.me",
+    "port": 42763
+,
     "version": "",
     "try-creative": false
   },
